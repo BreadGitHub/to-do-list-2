@@ -1,0 +1,28 @@
+.item {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  background: #fff;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.checkbox {
+  margin-right: 10px;
+}
+.text {
+  flex: 1;
+}
+.deleteButton {
+  background: transparent;
+  border: none;
+  color: #c00;
+  cursor: pointer;
+}
+.deleteButton:hover {
+  text-decoration: underline;
+}
